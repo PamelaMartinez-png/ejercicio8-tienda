@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<h1>¿Eliminar Producto?</h1>
+<p>¿Seguro que quieres eliminar: <strong th:text="${producto.nombre}"></strong>?</p>
+<form th:action="@{/productos/eliminar/{id}(id=${producto.id})}" method="post">
+    <input type="submit" value="Sí, eliminar">
+    <a th:href="@{/productos}">No, cancelar</a>
+</form>
+</body>
+</html>

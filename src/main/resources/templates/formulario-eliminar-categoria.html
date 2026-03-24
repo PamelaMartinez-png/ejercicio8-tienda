@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<h1>¿Eliminar Categoria?</h1>
+
+<p>Vas a eliminar: <strong th:text="${categoria.nombre}"></strong></p>
+
+<p>Descripción: <span th:text="${categoria.descripcion}"></span></p>
+
+<form th:action="@{/categorias/eliminar/{id}(id=${categoria.id})}" method="post">
+    <input type="submit" value="Sí, eliminar">
+    <a th:href="@{/categorias}">No, cancelar</a>
+</form>
+</body>
+</html>
